@@ -19,10 +19,8 @@ cask "pawstat" do
 
   caveats <<~EOS
     PawStat is ad-hoc signed without a paid Apple Developer ID certificate.
-    If macOS Gatekeeper blocks the first launch, run:
+    Before launching for the first time, clear the Gatekeeper quarantine flag:
       xattr -cr /Applications/PawStat.app
-    Or install directly with:
-      brew install --cask --no-quarantine listill/tap/pawstat
   EOS
 
   zap trash: [

@@ -1,6 +1,6 @@
 cask "pawstat" do
-  version "0.1.1"
-  sha256 "efee73c776d54f2bd93657ad8348d656e275353a72517670f76da27e147ea4d3"
+  version "0.1.2"
+  sha256 "e8ea847f91d1507fb083c3e9e05799c2635f413aae68c1c614217f80080ffd85"
 
   url "https://github.com/listill/PawStat/releases/download/v#{version}/PawStat-#{version}-arm64.dmg"
   name "PawStat"
